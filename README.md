@@ -20,23 +20,33 @@
 
 ## 👨‍💻 About Me
 
-```dart
-class MuhammadFayaz extends FlutterDeveloper {
-  final String name      = "Muhammad Fayaz";
-  final String username  = "fayazashraf98";
-  final String role      = "Mobile Developer";
-  final String focus     = "Flutter & Dart";
+<table>
+  <tr>
+    <td>🧑‍💻 <b>Name</b></td>
+    <td>Muhammad Fayaz</td>
+  </tr>
+  <tr>
+    <td>🐙 <b>GitHub</b></td>
+    <td><a href="https://github.com/fayazashraf98">@fayazashraf98</a></td>
+  </tr>
+  <tr>
+    <td>💼 <b>Role</b></td>
+    <td>Mobile Developer</td>
+  </tr>
+  <tr>
+    <td>🎯 <b>Focus</b></td>
+    <td>Flutter & Dart</td>
+  </tr>
+  <tr>
+    <td>❤️ <b>Passions</b></td>
+    <td>Cross-platform apps 📱 · Clean architecture 🏗️ · Beautiful UI/UX 🎨 · Open source 🌍</td>
+  </tr>
+  <tr>
+    <td>🚀 <b>Status</b></td>
+    <td>Open to exciting opportunities!</td>
+  </tr>
+</table>
 
-  List<String> get passions => [
-    "Building cross-platform mobile apps 📱",
-    "Clean architecture & best practices 🏗️",
-    "Beautiful UI/UX design 🎨",
-    "Open source contributions 🌍",
-  ];
-
-  String get currentStatus => "Open to exciting opportunities 🚀";
-}
-```
 
 ---
 
